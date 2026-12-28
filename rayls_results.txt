@@ -1,0 +1,14 @@
+rayls-sovereign-contracts ed8863885c8ed5d5d317d47a34c063907192687a
+[PASS] test_A1_unlisted_address_CAN_receive() (gas: 88050)
+[PASS] test_A2_blacklisted_cannot_receive_or_send() (gas: 197993)
+[PASS] test_A3_stranger_cannot_blacklist() (gas: 37113)
+[PASS] test_A4_burn_of_frozen_holder_REVERTS() (gas: 119732)
+[PASS] test_A5_unfreeze_burn_refreeze_works() (gas: 211458)
+[PASS] test_A6_pause_stops_transfers() (gas: 81006)
+[PASS] test_B1_unregistered_user_cannot_bridge() (gas: 43169)
+[PASS] test_B2_frozen_user_cannot_bridge() (gas: 187422)
+[PASS] test_B3_recipient_needs_no_approval_and_can_pass_it_on() (gas: 399420)
+[PASS] test_B4_private_freeze_and_pause_do_NOT_follow() (gas: 513797)
+[PASS] test_B5_owner_can_burn_on_public_chain() (gas: 434176)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 4.20ms (2.56ms CPU time)
+official suites (RaylsStableCoinHandler, TokenFreezeManagerV1_FreezeFlow): 45 passed, 0 failed

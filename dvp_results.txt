@@ -1,0 +1,5 @@
+[PASS] test_dvp_buyer_lacks_cash_nothing_moves() (gas: 431195)
+[PASS] test_dvp_frozen_seller_nothing_moves() (gas: 531141)
+[PASS] test_dvp_success() (gas: 508978)
+[PASS] test_dvp_unlisted_buyer_SETTLES() (gas: 488990)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 8.71ms (707.30µs CPU time)
