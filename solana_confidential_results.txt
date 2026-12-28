@@ -1,0 +1,20 @@
+OK  configure alice confidential account: success 
+OK  configure bob confidential account: success 
+OK  issuer thaws alice: success 
+OK  issuer thaws bob: success 
+OK  mint 100 to alice: success 
+OK  alice moves 60 into confidential balance: success 
+OK  alice applies pending balance: success 
+OK  confidential transfer 10 alice -> bob: success 
+OK  bob applies pending balance: success 
+    public balances: alice=40 bob=0
+OK  permanent delegate takes 95 (public is 40): rejected - insufficient funds, current balance is 40
+OK  permanent delegate takes the public 40: success 
+OK  issuer freezes alice: success 
+OK  frozen alice sends confidentially: rejected - Account is frozen
+OK  frozen alice withdraws from confidential: rejected - Account is frozen
+    public balances: alice=0 bob=40
+OK  issuer thaws alice again: success 
+OK  alice withdraws her hidden 50 (proves it was not taken): success 
+OK  bob withdraws the hidden 10 (proves it arrived): success 
+    public balances: alice=50 bob=50
