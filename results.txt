@@ -1,0 +1,10 @@
+=== RUN   TestPrivacy
+    privacy_test.go:60: blinding factors sum to 0 (0 = commitments balance)
+    privacy_test.go:74: observer with no keys (tries no blinding)                  recovered: -1
+    privacy_test.go:74: another bank (C) using its own view key on B's ciphertext  recovered: -1
+    privacy_test.go:74: another bank (C) reusing its own shared secret             recovered: -1
+    privacy_test.go:74: recipient B (own view private key)                         recovered: 425
+    privacy_test.go:74: auditor/operator holding B's registered view key           recovered: 425
+--- PASS: TestPrivacy (0.40s)
+PASS
+ok  	github.com/raylsnetwork/rayls-sovereign-relayer/test	0.422s
